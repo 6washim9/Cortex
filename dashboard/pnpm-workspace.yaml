@@ -1,0 +1,7 @@
+allowBuilds:
+  sharp: true
+
+onlyBuiltDependencies:
+  - sharp
+
+verifyDepsBeforeRun: false
